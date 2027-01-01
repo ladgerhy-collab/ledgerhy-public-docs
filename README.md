@@ -1,7 +1,6 @@
-# ledgerhy-public-docs
 # LedgerHy Public Documentation
 
-Public reference documentation and transparency notes for **LedgerHy LLC** (`https://ledgerhy.com/`).
+Public reference documentation and transparency notes for **LedgerHy LLC** (`https://ledgerhy.com/`), maintained at `https://github.com/ledgerhy/ledgerhy-public-docs`.
 
 ## Entity & Non-Affiliation Notice
 - **Legal Entity:** LedgerHy LLC (Wyoming Secretary of State Filing ID: `2026-002120363`)
@@ -18,5 +17,4 @@ Public reference documentation and transparency notes for **LedgerHy LLC** (`htt
 
 ## Repository Contents
 - `CHANGELOG.md` — High-level public release notes
-- `docs/architecture.md` — Non-custodial verification overview (no internal paths, IPs, or secrets)
-- `SECURITY.md` — Vulnerability reporting guidelinesv
+- `SECURITY.md` — Vulnerability reporting guidelines
