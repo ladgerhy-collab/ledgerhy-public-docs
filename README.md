@@ -21,9 +21,13 @@ Public reference documentation and transparency notes for **LedgerHy LLC** (`htt
 
 ## Developer Quickstart (Example)
 
-> Napomena: ovo je primjer dok se ne potvrde konačne API rute na `ledgerhy.com`.
+Napomena: ovo je primjer dok se ne potvrde konacne API rute na ledgerhy.com.
 
-```bash
-curl -sS -X POST "[https://ledgerhy.com/api/v1/verify](https://ledgerhy.com/api/v1/verify)" \
-  -H "Content-Type: application/json" \
-  -d '{"reference_id":"LH-2027-0001"}'
+curl -sS -X POST "https://ledgerhy.com/api/v1/verify" -H "Content-Type: application/json" -d '{"reference_id":"LH-2027-0001"}'
+
+## What the Response Means
+
+- status - Je li zapis potvrden (verified).
+- reference_id - Oznaka dokumenta ili posiljke koja se provjerava.
+- audit_log - Zapis u lancu (ID unosa, broj bloka i hash prethodnog/trenutnog zapisa).
+- consortium_proof - Potvrda da su cvorovi konzorcija potpisali zapis.
