@@ -18,3 +18,12 @@ Public reference documentation and transparency notes for **LedgerHy LLC** (`htt
 ## Repository Contents
 - `CHANGELOG.md` — High-level public release notes
 - `SECURITY.md` — Vulnerability reporting guidelines
+
+## Developer Quickstart (Example)
+
+> Napomena: ovo je primjer dok se ne potvrde konačne API rute na `ledgerhy.com`.
+
+```bash
+curl -sS -X POST "[https://ledgerhy.com/api/v1/verify](https://ledgerhy.com/api/v1/verify)" \
+  -H "Content-Type: application/json" \
+  -d '{"reference_id":"LH-2027-0001"}'
